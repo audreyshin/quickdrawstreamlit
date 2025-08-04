@@ -1,0 +1,57 @@
+index,category,prompt_id,input_mode,prediction,normalized_prediction,is_correct,timestamp
+0,airplane,zero_cot,stroke,label: kangaroo,label kangaroo,False,2025-08-04T00:38:45.659893
+1,arm,zero_cot,stroke,label: tree,label tree,False,2025-08-04T00:38:46.097357
+2,barn,zero_cot,stroke,label: car,label car,False,2025-08-04T00:38:46.588766
+3,baseball bat,zero_cot,stroke,label: umbrella,label umbrella,False,2025-08-04T00:38:47.297291
+4,bird,zero_cot,stroke,label: lightning bolt,label lightning bolt,False,2025-08-04T00:38:47.862675
+5,boomerang,zero_cot,stroke,label: lightning bolt,label lightning bolt,False,2025-08-04T00:38:48.988987
+6,broom,zero_cot,stroke,label: pencil,label pencil,False,2025-08-04T00:38:49.610152
+7,butterfly,zero_cot,stroke,label: shoe,label shoe,False,2025-08-04T00:38:50.024298
+8,candle,zero_cot,stroke,label: shoe,label shoe,False,2025-08-04T00:38:50.507683
+9,carrot,zero_cot,stroke,label: cat,label cat,False,2025-08-04T00:38:51.158418
+10,chair,zero_cot,stroke,label: tree,label tree,False,2025-08-04T00:38:51.777048
+11,clock,zero_cot,stroke,label: shoe,label shoe,False,2025-08-04T00:38:52.541100
+12,computer,zero_cot,stroke,label: shoe,label shoe,False,2025-08-04T00:38:52.979742
+13,cow,zero_cot,stroke,label: shoe,label shoe,False,2025-08-04T00:38:53.607508
+14,cup,zero_cot,stroke,label: saxophone,label saxophone,False,2025-08-04T00:38:54.443060
+15,dog,zero_cot,stroke,label: squirrel,label squirrel,False,2025-08-04T00:38:54.741800
+16,duck,zero_cot,stroke,label: violin,label violin,False,2025-08-04T00:38:55.699136
+17,envelope,zero_cot,stroke,label: umbrella,label umbrella,False,2025-08-04T00:38:56.143723
+18,eyeglasses,zero_cot,stroke,label: cat,label cat,False,2025-08-04T00:38:56.712753
+19,fence,zero_cot,stroke,label: car,label car,False,2025-08-04T00:38:57.160538
+20,foot,zero_cot,stroke,label: fish,label fish,False,2025-08-04T00:38:58.053727
+21,frying pan,zero_cot,stroke,label: bicycle,label bicycle,False,2025-08-04T00:39:00.809318
+22,hat,zero_cot,stroke,label: face,label face,False,2025-08-04T00:39:01.371698
+23,hockey puck,zero_cot,stroke,label: map,label map,False,2025-08-04T00:39:01.994886
+24,house,zero_cot,stroke,label: dog,label dog,False,2025-08-04T00:39:02.468161
+25,key,zero_cot,stroke,label: fish,label fish,False,2025-08-04T00:39:03.313946
+26,laptop,zero_cot,stroke,label: skyline,label skyline,False,2025-08-04T00:39:03.999196
+27,leg,zero_cot,stroke,label: line,label line,False,2025-08-04T00:39:04.642365
+28,lipstick,zero_cot,stroke,label: mailbox,label mailbox,False,2025-08-04T00:39:05.170050
+29,marker,zero_cot,stroke,label: ice cream,label ice cream,False,2025-08-04T00:39:05.550297
+30,mountain,zero_cot,stroke,label: shoe,label shoe,False,2025-08-04T00:39:06.145275
+31,mouth,zero_cot,stroke,label: fish,label fish,False,2025-08-04T00:39:06.583321
+32,nail,zero_cot,stroke,label: arrow,label arrow,False,2025-08-04T00:39:06.953927
+33,octagon,zero_cot,stroke,label: shoe,label shoe,False,2025-08-04T00:39:07.684878
+34,palm tree,zero_cot,stroke,label: pants,label pant,False,2025-08-04T00:39:08.245274
+35,paper clip,zero_cot,stroke,label: cat,label cat,False,2025-08-04T00:39:08.749007
+36,picture frame,zero_cot,stroke,label: map,label map,False,2025-08-04T00:39:09.250010
+37,pizza,zero_cot,stroke,label: face,label face,False,2025-08-04T00:39:09.607662
+38,potato,zero_cot,stroke,label: shoe,label shoe,False,2025-08-04T00:39:10.242208
+39,purse,zero_cot,stroke,label: ice cream,label ice cream,False,2025-08-04T00:39:10.923963
+40,rake,zero_cot,stroke,label: tree,label tree,False,2025-08-04T00:39:11.317114
+41,scissors,zero_cot,stroke,label: face,label face,False,2025-08-04T00:39:11.903311
+42,shorts,zero_cot,stroke,label: candle,label candle,False,2025-08-04T00:39:12.489497
+43,skateboard,zero_cot,stroke,label: fish,label fish,False,2025-08-04T00:39:12.823932
+44,snowman,zero_cot,stroke,label: fish,label fish,False,2025-08-04T00:39:13.374367
+45,sock,zero_cot,stroke,label: tree,label tree,False,2025-08-04T00:39:13.847832
+46,stairs,zero_cot,stroke,label: cat,label cat,False,2025-08-04T00:39:14.423260
+47,stop sign,zero_cot,stroke,label: shoe,label shoe,False,2025-08-04T00:39:14.872755
+48,sword,zero_cot,stroke,label: kangaroo,label kangaroo,False,2025-08-04T00:39:15.418317
+49,telephone,zero_cot,stroke,label: skyline,label skyline,False,2025-08-04T00:39:15.875622
+50,toilet,zero_cot,stroke,label: shoe,label shoe,False,2025-08-04T00:39:16.571618
+51,traffic light,zero_cot,stroke,label: airplane,label airplane,False,2025-08-04T00:39:17.082548
+52,t-shirt,zero_cot,stroke,label: kangaroo,label kangaroo,False,2025-08-04T00:39:17.515451
+53,underwear,zero_cot,stroke,label: snake,label snake,False,2025-08-04T00:39:18.056371
+54,wheel,zero_cot,stroke,label: face,label face,False,2025-08-04T00:39:18.589574
+55,wine glass,zero_cot,stroke,label: cat,label cat,False,2025-08-04T00:39:19.228879
